@@ -1,0 +1,15 @@
+f=open("demo.txt","r") #filename thatuwanttoopen,mode
+data=f.read()
+print(data)
+print(type(data))
+f.close()
+f=open("demo.txt","r")
+line1=f.readline()
+print(line1)  
+f.close()
+
+f=open("demo.txt","w")
+f.write("I want to learn java")
+f.close()
+f=open("sample.txt","a")
+f.close()
